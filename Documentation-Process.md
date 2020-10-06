@@ -1,1 +1,11 @@
 Welcome to the Create4 wiki!
+
+
+Initial System Requirements
+Problem Statement: The number of elderly Australians continues to rise. By 2050, one quarter of all Australians will be aged over 65 (AHRC, 2015). 
+
+Concept: A platform with an accompanying application that aims to connect all those who are involved in the care and well-being of an elderly person who is receiving in-home care.
+
+Interaction Paradigms: The primary interaction paradigms for that of careers will be mobile and tablet interactions, to allow for distributed efficient access to communication networks, something to help ease communication breakdowns as referred to the previous section. As well as, this will assist fringe cases and the ability to be able to move around different in-home care locations and access the devices on the ubiquitous technology of a phone application. Moreover, for those who are cared for the application will be fixed on a tablet or interaction screen of some kind, in a central location in their home, making the system co-located and allowing for easing access points of interaction with the system as was specified in the framework analysis in our Share-ability ICT aims.  
+
+Interaction Modes: Conversing is a primary interaction mode at the core of the application as users will use conversational approaches to communicate between one another certain types of information in different co-located and distributed locations of the system. Other implicit data logging activities in relation to real-time activity representation will be included as a mode of interaction as the application allows users to log different locations and time of different people as a mode of social collaborative interaction. Other interactions include communication through pictures and audio calls between user and stakeholder groups. Although the majority of communication is real time and activity trace will be shown through time tagging, to allow for clear transparency amongst real time activity representation. 
