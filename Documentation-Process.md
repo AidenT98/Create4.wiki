@@ -1,7 +1,7 @@
 Welcome to the Create4 wiki!
 
 Design for Location Framework Adaptation: 
-![](https://github.com/AidenT98/Create4/blob/master/Screen%20Shot%202020-10-09%20at%209.52.25%20am.png)
+![](DFL.jpg)
 Initial System Requirements
 Problem Statement: The number of elderly Australians continues to rise. By 2050, one quarter of all Australians will be aged over 65 (AHRC, 2015). 
 
