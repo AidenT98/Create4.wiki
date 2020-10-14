@@ -1,7 +1,10 @@
 Welcome to the Create4 wiki!
 
-Design for Location Framework Adaptation: 
+Design for Location Framework For the Current Project: 
 ![](https://github.com/AidenT98/Create4/blob/master/DFL.jpg)
+
+Our Re-adaptation of the framework for socialised, synchronous co-located, and distributed design as a metaphor based upon thee Design for location framework:
+ ![](https://github.com/AidenT98/Create4/blob/master/DFL-adpated.png)
 Initial System Requirements
 Problem Statement: The number of elderly Australians continues to rise. By 2050, one quarter of all Australians will be aged over 65 (AHRC, 2015). 
 
