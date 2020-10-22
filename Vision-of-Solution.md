@@ -3,7 +3,7 @@ We broke our vision of solution down into clear concise points as follows:
 **Concept:** A platform with an accompanying application that aims to connect all those who are involved in the care and well-being of an elderly person who is receiving in-home care.
  
 **Overall Aim:**
-•	Make real-time data relating to the health and well-being of elderly residents readily and easily accessible to all relevant parties
+	Make real-time data relating to the health and well-being of elderly residents readily and easily accessible to all relevant parties
 
 **Measurable Goals:**
 1.	Communication efficiency
