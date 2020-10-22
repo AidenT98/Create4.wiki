@@ -1,4 +1,5 @@
 We broke our vision of solution down into clear concise points as follows:
+
 **Concept:** A platform with an accompanying application that aims to connect all those who are involved in the care and well-being of an elderly person who is receiving in-home care.
  
 **Overall Aim:**
