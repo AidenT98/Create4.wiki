@@ -72,7 +72,7 @@ _Probe:_ Does the system meet the information security/privacy requirements/expe
 _Probe:_ Does the system make it easier to communicate with the carers and residents?
 
 
-**Potential Post Walkthrough and Interview Evaluations Questionnaire for eldery residents: **
+Research into Potential Post Walkthrough and Interview Evaluations Questionnaire for eldery residents:
 http://www.iiisci.org/journal/CV$/sci/pdfs/HA404DI18.pdf  
 
 https://docs.google.com/forms/d/1-JfrqTsTSZPZlGYG_8EZffAII_1wyLOxb-7BlrKfcRk/prefill
