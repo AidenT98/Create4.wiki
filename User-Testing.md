@@ -2,7 +2,10 @@
 **Methodology:** Hositical social-connectivity evaluation (Time on Task, Interviews, Probes, thoughts aloud) 
 
 
-**Results recording sheet:** https://docs.google.com/spreadsheets/d/1_fJE6e8rCmP-cOZnUwQcspA3ABDtNFEvgcAsfzUIVaw/edit#gid=768022776
+**Results recording sheet:** Please see our results recording methods at these links:
+https://docs.google.com/spreadsheets/d/1_fJE6e8rCmP-cOZnUwQcspA3ABDtNFEvgcAsfzUIVaw/edit#gid=768022776
+https://docs.google.com/forms/d/1-JfrqTsTSZPZlGYG_8EZffAII_1wyLOxb-7BlrKfcRk/prefill
+
 
 **E.g. User test 1 (Residents):**
 
@@ -75,5 +78,4 @@ _Probe:_ Does the system make it easier to communicate with the carers and resid
 Research into Potential Post Walkthrough and Interview Evaluations Questionnaire for eldery residents:
 http://www.iiisci.org/journal/CV$/sci/pdfs/HA404DI18.pdf  
 
-https://docs.google.com/forms/d/1-JfrqTsTSZPZlGYG_8EZffAII_1wyLOxb-7BlrKfcRk/prefill
 
