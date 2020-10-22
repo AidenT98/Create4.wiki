@@ -5,6 +5,7 @@
 **Results recording sheet:** https://docs.google.com/spreadsheets/d/1_fJE6e8rCmP-cOZnUwQcspA3ABDtNFEvgcAsfzUIVaw/edit#gid=768022776
 
 **E.g. User test 1 (Residents):**
+
 **User Goal:** Communicate an issue for resolution with the carers (Some form of home assistance)
 **Task:** Use the application to communicate with the carer something that needs doing (Say the garden is out of control and the grass needs mowing, how would you use the application to resolve this?)
 **Screen to be used: **
@@ -25,6 +26,7 @@ _Probe:_ Does the system meet the information security/privacy requirements/expe
 _Probe:_ Does the system make it easier to communicate with the carers?
 
 **E.g. User test 2 (carer):**
+
 **User Goal:** Communicate with the family how the person in care is doing and what they are requiring assistance with.
 **Task:** Leave a note for the family about how the resident is doing and what tasks required assistance.
 Screen to be used: 
@@ -47,6 +49,7 @@ _Probe:_ Does this make communication with the families and residents easier for
 
 
 **E.g. User test 3 (Family member):**
+
 **User Goal:** Co-operation between the communication of carers/ residents and family members allowing for them to be a third feedback stakeholder in the communicative cycle of users. 
 **Task:** Add a comment to the note, to let the person who previously posted the note know some piece of information. 
 **Screen to be used: **
