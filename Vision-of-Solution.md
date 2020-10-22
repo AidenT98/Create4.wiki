@@ -34,7 +34,7 @@ We will apply the S.M.A.R.T user goals scheme to test our prototypes with users 
 •	Transparent about health and other concerns
 •	Communicative about their viewpoints and input
  
-Note: Scope for Consideration
+**Scope for Consideration**
 1.	The elderly who reside in aged-care facilities
 2.	The elderly who are receiving care in their home
  
