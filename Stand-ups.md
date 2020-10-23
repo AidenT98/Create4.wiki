@@ -1,7 +1,7 @@
 Our team conducted stand ups in weeks 8 & 10 to discuss our progress and re-evaluate milestones for the project.
 (Standup Image here)
 
-**Week 8 Standup:**
+## Week 8 Standup:
 (Power Point Image here)
 During the Week 8 Standup we gave an introduction to our domain, identifying the problem space / design opportunity and then talked through our aims for the project. We showed our early adobe Xd prototype and discussed the user experience requirements we have identified as aims for the low fidelity prototype. You can see our power-point at the following link: https://drive.google.com/file/d/1T0-F4XHQUziUqVm_UpNZKW_00rW2joqt/view?usp=sharing
 
@@ -15,7 +15,7 @@ These were issues we had already identified in our research in preparation for d
 **Feedback provided:**
 Overall the feedback showed that we are on the right track. We need to ensure we are considering fringe and edge cases within our user base.
 
-**Week 10 Standup:**
+## Week 10 Standup:
 
 During the week 10 standup we covered how our domain is evolving, the progression of our mid-fidelity prototype, explained the framework & approach our team is undertaking, discussed some areas to address before the showcase and explained how we aim to achieve these. You can see the power-point at the following link: https://drive.google.com/file/d/1ODGhDboBxRzl6oj1Kl3lPMavX02I7WM2/view?usp=sharing
 
