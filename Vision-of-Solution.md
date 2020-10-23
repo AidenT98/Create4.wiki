@@ -30,7 +30,7 @@ We will apply the S.M.A.R.T user goals scheme to test our prototypes with users 
 * Shareable about patient data
 * Transparent about carer’s duties
 * Communicative about extra needs
-**For the families: **
+**For the families:**
 * Shareable about carer’s duties and resident’s routine
 * Transparent about health and other concerns
 * Communicative about their viewpoints and input
