@@ -1,4 +1,11 @@
 # Welcome to the Create4 wiki!
+
+## Our Team
+* Madeline Lockyer
+* Anshuman Mander
+* Aiden Taylor
+* Finn Beardmore
+
 ## How our team collaborated on this project: 
 Our team made use of google docs for our documentation process as it allows for seamless synchronous collaboration work. This has been formatted bellow for our wiki, throughout the lifespan of our team we made use of a Trello board to manage and delegate our tasks. 
 
