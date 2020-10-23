@@ -58,9 +58,13 @@ _Probe:_ Does this make communication with the families and residents easier for
 **User Goal:** Co-operation between the communication of carers/ residents and family members allowing for them to be a third feedback stakeholder in the communicative cycle of users. 
 
 **Task:** Add a comment to the note, to let the person who previously posted the note know some piece of information.
+
 **Time taken to achieve this goal:**
+
 **Clicks/Taps required:**
+
 **Does the user understand all of the information being communicated to the carer/resident:**
+
 **Interview questionnaire:**
 
 * Were you able to examine and see all the data gathered by both the resident and carer?
