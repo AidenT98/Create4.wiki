@@ -16,28 +16,28 @@ We will apply the S.M.A.R.T user goals scheme to test our prototypes with users 
 (User needs Image)
 
 **For those in care:**
-•	Display of appropriate information for ease of understanding (Relevant system feedback to understand system interactions)
-•	Ease of use/Simple interface (to allow proper usage/control of system)
-•	Information security/overall privacy (give users sense of security)
-•	Control over data flow (ability to restrict data sharing according to their comfort, makes them more willing to share information) 
-•	Shareable to closed ones (ability to let them know that data is shared with their loved ones)
-•	Transparent among all users (No restrictive information flow, unless deemed necessary)
-•	Communicative about user’s needs and struggles (reflective to other users about what they desire)
+* Display of appropriate information for ease of understanding (Relevant system feedback to understand system interactions)
+* Ease of use/Simple interface (to allow proper usage/control of system)
+* Information security/overall privacy (give users sense of security)
+* Control over data flow (ability to restrict data sharing according to their comfort, makes them more willing to share information) 
+* Shareable to closed ones (ability to let them know that data is shared with their loved ones)
+* Transparent among all users (No restrictive information flow, unless deemed necessary)
+* Communicative about user’s needs and struggles (reflective to other users about what they desire)
 
 **For those caring:**
-•	Efficiency of uploads, minimal routine time consumption (important for adoption of new system)
-•	No redundant notification or extra workload (doesn’t demand extra time and effort from those caring) 
-•	Shareable about patient data
-•	Transparent about carer’s duties
-•	Communicative about extra needs
+* Efficiency of uploads, minimal routine time consumption (important for adoption of new system)
+* No redundant notification or extra workload (doesn’t demand extra time and effort from those caring) 
+* Shareable about patient data
+* Transparent about carer’s duties
+* Communicative about extra needs
 **For the families: **
-•	Shareable about carer’s duties and resident’s routine
-•	Transparent about health and other concerns
-•	Communicative about their viewpoints and input
+* Shareable about carer’s duties and resident’s routine
+* Transparent about health and other concerns
+* Communicative about their viewpoints and input
  
 **Scope for Consideration**
-1.	The elderly who reside in aged-care facilities
-2.	The elderly who are receiving care in their home
+1. The elderly who reside in aged-care facilities
+2. The elderly who are receiving care in their home
  
 Moving forward, the team's focus will be on designing a solution for those who are aging in their own home. 
  
