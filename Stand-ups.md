@@ -10,10 +10,7 @@ India: What are the interfaces you have designed for the two different stakehold
 
 Alex: How have you considered the residents desire for privacy of information? There is information that carers or families might not want the residents to see when communicating with one another, how do you aim to manage that?
 
-These were issues we had already identified in our research in preparation for designing the application, we aim to resolve these issues with a very user-focused design. Consistent user testing, gathering meaningful insights into what users expect and want from the application will be essential to the system being adopted within the domain.
-
-**Feedback provided:**
-Overall the feedback showed that we are on the right track. We need to ensure we are considering fringe and edge cases within our user base.
+While these were issues we had already identified in our research we decided to ensure this was being clearly conveyed to users by our prototype. We aim to resolve these issues with a highly user-centric design. Consistent user testing, gathering meaningful insights into what users expect and want from the application will be essential to the system being adopted within the domain. This was useful feedback and informed us of expectations for our next stand up in week 10.
 
 ## Week 10 Standup:
 
@@ -23,9 +20,9 @@ During the week 10 standup we covered how our domain is evolving, the progressio
 
 Awais: How are you considering where this is located? Is it a fixed location application such as a tablet that is on a table? How do the other stakeholders interact with the prototype?
 
-Different users are intended to see different interfaces so there is a mobile based application for the carers and family but we will look to design for a tablet screen that would be located within the home for those in care.
+This question identified to us that we need to be clear in our approach about how we are considering the mobile aspect of the project. Different users are intended to see different interfaces so, there is a mobile based application for the carers and family but we have focused on the design for a tablet screen that would be located within the home for those in care. The mobile application will not be completed by the time we reach showcase as our focus is on making a meaningful application within the design space that meets the users expectations before focusing on the functionality such as mobile responsiveness.
 
-**Feedback provided:**
+**Additional Feedback provided:**
 Always consider what you aim to get out of doing a task, it is important to get value out of the tasks that are assigned. 
 
 
