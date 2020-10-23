@@ -9,6 +9,7 @@ We broke our vision of solution down into clear concise points as follows:
 1.	Communication efficiency
 2.	Shareability
 3.	Transparency 
+
 We will apply the S.M.A.R.T user goals scheme to test our prototypes with users so we are able to gain meaningful insights to how the system is performing in achieving the overall goals. 
 
 **Experience Requirements (User needs):**
