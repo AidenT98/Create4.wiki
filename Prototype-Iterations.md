@@ -6,7 +6,7 @@ Following this to iterate into high-fidelity we applied the HTML stack to create
 https://reverent-austin-b1e74a.netlify.app/?fbclid=IwAR1tFXacqcVAJqa-FcDRU3_6nhRogs3kpC-kuRl3uqJP74AJu0hsguYe-Rg
 
 ## Low Fidelity Prototype
-Building from our [[Research|Home]], [[Initial Investigations|Home]] and subsequent [[Vision of Solution|Vision of Solution]] we started building a low fidelity prototype to gather user testing within potential users. 
+Building from our [[Research|Project Introduction]], [[Initial Investigations|Project Introduction]] and subsequent [[Vision of Solution|Vision of Solution]] we started building a low fidelity prototype to gather user testing within potential users. 
 
 ## Medium Fidelity Prototype
 Following our user testing (see [[User Testing|User Testing]]) & stand ups (see [[Stand ups|Stand ups]]) relevant iterations to the prototype were made as our understanding of how the users are crossing the gulfs of execution and evaluation developed and we gained meaningful insights. This lead to our medium fidelity prototype which build upon our low fidelity prototype
