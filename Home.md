@@ -1,5 +1,5 @@
 # Welcome to the Create4 wiki!
-Firstly, it should be noted how our team collaborated on this project. Our team made use of google docs for our documentation process as it allows for seamless synchronous collaboration work. This has been formatted bellow for our wiki, throughout the lifespan of our team we made use of a Trello board to manage and delegate our tasks. 
+Firstly, how our team collaborated on this project: Our team made use of google docs for our documentation process as it allows for seamless synchronous collaboration work. This has been formatted bellow for our wiki, throughout the lifespan of our team we made use of a Trello board to manage and delegate our tasks. 
 
 (Trello Image)
 You can follow this link to check out our board yourself: https://trello.com/b/rUTcykoZ/deco3500-create4
