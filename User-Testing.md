@@ -63,8 +63,6 @@ _Probe:_ Does this make communication with the families and residents easier for
 
 **Clicks/Taps required:**
 
-**Does the user understand all of the information being communicated to the carer/resident:**
-
 **Interview questionnaire:**
 
 * Were you able to examine and see all the data gathered by both the resident and carer?
