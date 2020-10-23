@@ -3,7 +3,7 @@ Design for Location Framework For the Current Project:
 
 Our Re-adaptation of the framework for socialised, synchronous co-located, and distributed design as a metaphor based upon thee Design for location framework:
  ![](https://github.com/AidenT98/Create4/blob/master/DFL-adpated.png)
-Initial System Requirements
+## Initial System Requirements
 **Problem Statement:** The number of elderly Australians continues to rise. By 2050, one quarter of all Australians will be aged over 65 (AHRC, 2015). 
 
 **Concept:** A platform with an accompanying application that aims to connect all those who are involved in the care and well-being of an elderly person who is receiving in-home care.
