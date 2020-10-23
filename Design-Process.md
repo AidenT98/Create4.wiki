@@ -1,3 +1,5 @@
+## Research
+In our domain research and initial investigation we found that existing solutions within the design space are all struggling with universal adoption with very few care facilities using the same applications. To resolve this, we focused heavily on user-centric design so our research was core to the development of our solution. User testing & Interviews drove design iterations and guided us in the direction to better understand how to implement social and mobile technologies within the domain. We also continued reading existing research to guide the prototype iterations. Overall, our team put a lot of focus on how research will be able to benefit the prototype and the impact of this research can be seen throughout each iteration of our prototype.
 
 Design for Location Framework For the Current Project: 
 ![](https://github.com/AidenT98/Create4/blob/master/DFL.jpg)
