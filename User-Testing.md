@@ -60,9 +60,7 @@ _Probe:_ Does this make communication with the families and residents easier for
 **Task:** Add a comment to the note, to let the person who previously posted the note know some piece of information.
 **Screen to be used:**
 
-
-
-
+no changes?
 
 **Time taken to achieve this goal: **
 **Clicks/Taps required:**
