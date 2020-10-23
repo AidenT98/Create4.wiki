@@ -10,7 +10,7 @@ In our [[domain research|Project Introduction]] and [[initial investigation|Proj
 
 **Interaction Modes:** Conversing is a primary interaction mode at the core of the application as users will use conversational approaches to communicate between one another certain types of information in different co-located and distributed locations of the system. Other implicit data logging activities in relation to real-time activity representation will be included as a mode of interaction as the application allows users to log different locations and time of different people as a mode of social collaborative interaction. Other interactions include communication through pictures and audio calls between user and stakeholder groups. Although the majority of communication is real time and activity trace will be shown through time tagging, to allow for clear transparency amongst real time activity representation. 
 
-These have been further built upon in our [[Vision of Solution|Vision of Solution]]
+**Our system requirements are built upon and we begin the design process with our [[Vision of Solution|Vision of Solution]]**
 ## Design for Location Framework For the Current Project: 
 ![](https://github.com/AidenT98/Create4/blob/master/DFL.jpg)
 
