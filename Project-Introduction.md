@@ -9,7 +9,7 @@
 ## Our Project
 
 ## How our team collaborated on this project: 
-The team communicated on a regular basis using Facebook messenger while making use of google docs for our documentation process as it allows for seamless synchronous collaboration work. This has been formatted bellow for our wiki, throughout the lifespan of our team we made use of a Trello board to manage and delegate our tasks. 
+The team communicated on a regular basis using Facebook messenger while making use of google docs for our documentation process as it allows for seamless synchronous collaboration work. This has been formatted bellow for our wiki, throughout the lifespan of our team we made use of a Trello board to track our milestones and how they are progressing. 
 
 (Trello Image)
 You can follow this link to check out our board yourself: https://trello.com/b/rUTcykoZ/deco3500-create4
