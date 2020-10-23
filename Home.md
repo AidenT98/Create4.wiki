@@ -10,5 +10,5 @@ This project branched from early domain research undertaken by Maddy which you c
 (Maddys Poster)
 
 
-## Concept Proposal
+## Initial Investigations + Concept Proposal
 Following this our team formed and we made a group decision that there was lots of room for innovation within the domain/problem space. This research was built upon in our initial investigations which informed our aims to capitalize on the design opportunities presented. We also clearly identified our intended audience which later informed our decisions for who to conduct user testing with and how to undertake the testing. This concept proposal document can be found here: https://drive.google.com/file/d/1QFKHKQbJz9Ou83SMFMJsI8Eqw0db6GUw/view?usp=sharing
