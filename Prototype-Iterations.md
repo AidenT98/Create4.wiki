@@ -1,3 +1,3 @@
 Building from our [[Research|Home]], [[Initial Investigations|Home]] and subsequent [[Vision of Solution|Vision of Solution]] we started building a low fidelity prototype to gather user testing within potential users. This prototype can be interacted with at: https://xd.adobe.com/view/94af9962-936a-42ac-6b3a-2458c36d45f9-e29e/?fullscreen
 
-Following our user testing (see [[User Testing|User Testing]]) &  [[Stand ups|Stand ups]]We made relevant iterations to the prototype as our understanding of how the users are crossing the gulfs of execution and evaluation and made relevant changes as can be seen.
+Following our user testing (see [[User Testing|User Testing]]) &  [[Stand ups|Stand ups]] we made relevant iterations to the prototype as our understanding of how the users are crossing the gulfs of execution and evaluation and made relevant changes as can be seen.
