@@ -5,6 +5,7 @@
 * Anshuman Mander
 * Aiden Taylor
 * Finn Beardmore
+![](https://github.com/AidenT98/Create4/tree/master/Create4Logo.png)
 
 ## Our Project
 
