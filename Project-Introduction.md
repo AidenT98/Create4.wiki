@@ -6,19 +6,24 @@
 * Aiden Taylor
 * Finn Beardmore
 
-![Create 4 Logo](https://github.com/AidenT98/Create4/blob/master/Images/Create4Logo.png)
+<img src="https://github.com/AidenT98/Create4/blob/master/Images/newLogo.jpg" height="35%" width="35%">
 
 ## Our Project
+https://create4deco3500.netlify.app/
+
+<img src="https://github.com/AidenT98/Create4/blob/master/Images/Poster.png" height="80%" width="80%">
 
 ## How our team collaborated on this project: 
 The team communicated on a regular basis using Facebook messenger while making use of google docs for our documentation process as it allows for seamless synchronous collaboration work. This has been formatted bellow for our wiki, throughout the lifespan of our team we made use of a Trello board to track our milestones and how they are progressing. 
 
-(Trello Image)
+<img src="https://github.com/AidenT98/Create4/blob/master/Images/TrelloBoard.PNG" height="60%" width="60%">
+
 You can follow this link to check out our board yourself: https://trello.com/b/rUTcykoZ/deco3500-create4
 
 ## Domain Research 
 This project branched from early domain research undertaken by Maddy which you can read here: https://drive.google.com/file/d/176fDIapTC7HiXUUoJ81lilKC9JTcX619/view?usp=sharing
-(Maddys Poster)
+
+<img src="https://github.com/AidenT98/Create4/blob/master/Images/MaddysPoster.png" height="60%" width="60%">
 
 
 ## Initial Investigations + Concept Proposal
