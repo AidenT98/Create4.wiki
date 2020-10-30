@@ -13,7 +13,8 @@ We broke our vision of solution down into clear concise points as follows:
 We will apply the S.M.A.R.T user goals scheme to test our prototypes with users so we are able to gain meaningful insights to how the system is performing in achieving the overall goals. 
 
 ## Experience Requirements
-(User needs Image)
+
+<img src="https://github.com/AidenT98/Create4/blob/master/Images/VisualRepresentation.png" height="60%" width="60%">
 
 **For those in care:**
 * Display of appropriate information for ease of understanding (Relevant system feedback to understand system interactions)
@@ -49,6 +50,6 @@ Over the past decade there has been a decrease in individuals accessing permanen
  
 Further, various journal articles and cutting-edge aged-care providers (Five Good Friends)  are labelling the next few years as the time for a 'care revolution'- changing the shape of how we care for our elderly in Australia. If they are indeed right, this would not only impact the aging generations but their close contacts such as family members or friends, who often oversee their care. The introduction of an optimised communication system would afford those overseeing the care of an elderly person more time as they are not having to interact with cumbersome ICT systems.
 
-Draft 1 Visual (Friday Studio Drawing): 
-(Image #1)
-(Image #2)
+## Early Draft
+
+<img src="https://github.com/AidenT98/Create4/blob/master/Images/ExperienceRequirementsDraft1.png" data-rotate="90" height="50%" width="50%">
