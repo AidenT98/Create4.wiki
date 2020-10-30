@@ -1,11 +1,22 @@
 # User Testing & Evaluations (Evaluation Protocol) 
 **Methodology:** Hositical social-connectivity evaluation (Time on Task, Interviews, Probes, thoughts aloud) 
 
+We recorded all of our user testing results in the following documents which you can read the raw data from directly:
 
-**Results recording sheet:** Please see our results recording methods at these links:
+**Results recording sheets:**
+
 https://docs.google.com/spreadsheets/d/1_fJE6e8rCmP-cOZnUwQcspA3ABDtNFEvgcAsfzUIVaw/edit#gid=768022776
+
 https://docs.google.com/forms/d/1-JfrqTsTSZPZlGYG_8EZffAII_1wyLOxb-7BlrKfcRk/prefill
 
+https://drive.google.com/file/d/1h_OMUHVH8OhsCsx9uavHro_lEIlqAxKE/view?usp=sharing
+
+<img src="https://github.com/AidenT98/Create4/blob/master/Images/UserTestingSheet.PNG" height="40%" width="40%">
+<img src="https://github.com/AidenT98/Create4/blob/master/Images/Tam.PNG" height="40%" width="40%">
+
+Our TAM questionnaire followed Research into Potential Post Walkthrough and Interview Evaluations Questionnaire for eldery residents at: http://www.iiisci.org/journal/CV$/sci/pdfs/HA404DI18.pdf  
+
+User testing followed to following format designed to derive meaningful insights into how the technology could be used:
 
 **E.g. User test 1 (Residents):**
 
@@ -17,6 +28,8 @@ https://docs.google.com/forms/d/1-JfrqTsTSZPZlGYG_8EZffAII_1wyLOxb-7BlrKfcRk/pre
 **Time taken to achieve goal:**
 
 **Clicks/Taps required:**
+
+<img src="https://github.com/AidenT98/Create4/blob/master/Images/UserTest1Screen.png" height="40%" width="40%">
 
 **Interview questionnaire:**
 * Do you understand all of the information being communicated to the carer/family?:
@@ -39,6 +52,7 @@ Screen to be used:
 **Time taken to achieve goal:**
 **Clicks/Taps required:**
 
+<img src="https://github.com/AidenT98/Create4/blob/master/Images/UserTest2Screen.png" height="40%" width="40%">
 
 **Interview questionnaire:**
 * Were you able to communicate all of the information you wanted to with the resident/family?:
@@ -63,6 +77,8 @@ _Probe:_ Does this make communication with the families and residents easier for
 
 **Clicks/Taps required:**
 
+<img src="https://github.com/AidenT98/Create4/blob/master/Images/UserTest3Screen.png" height="40%" width="40%">
+
 **Interview questionnaire:**
 
 * Were you able to examine and see all the data gathered by both the resident and carer?
@@ -76,7 +92,5 @@ _Probe:_ Does the system meet the information security/privacy requirements/expe
 _Probe:_ Does the system make it easier to communicate with the carers and residents?
 
 
-Research into Potential Post Walkthrough and Interview Evaluations Questionnaire for eldery residents:
-http://www.iiisci.org/journal/CV$/sci/pdfs/HA404DI18.pdf  
 
 
