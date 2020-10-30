@@ -12,7 +12,7 @@
 
 <img src="https://github.com/AidenT98/Create4/blob/master/Images/Poster.png" height="80%" width="80%">
 
-This wiki page documents how Create4 approached designing Social & Mobile technologies within our decided domain space. The [[Domain Research|Project Introduction#domain-research]] and initial investigations can be found just
+This wiki page documents how Create4 approached designing Social & Mobile technologies within our decided domain space. The [[Domain Research|Project Introduction#domain-research]] and [[Domain Research|Project Introduction#initial-investigations--concept-proposal]] introduces the domain/problem space and identifies many of the design opportunities for social & mobile technologies.
 https://create4deco3500.netlify.app/
 
 ## How our team collaborated on this project: 
