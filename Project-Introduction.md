@@ -9,9 +9,11 @@
 <img src="https://github.com/AidenT98/Create4/blob/master/Images/newLogo.jpg" height="35%" width="35%">
 
 ## Our Project
-https://create4deco3500.netlify.app/
 
 <img src="https://github.com/AidenT98/Create4/blob/master/Images/Poster.png" height="80%" width="80%">
+
+This wiki page documents how Create4 approached designing Social & Mobile technologies within our decided domain space. The [[Domain Research|Project Introduction#domain-research]] and initial investigations can be found just
+https://create4deco3500.netlify.app/
 
 ## How our team collaborated on this project: 
 The team communicated on a regular basis using Facebook messenger while making use of google docs for our documentation process as it allows for seamless synchronous collaboration work. This has been formatted bellow for our wiki, throughout the lifespan of our team we made use of a Trello board to track our milestones and how they are progressing. 
