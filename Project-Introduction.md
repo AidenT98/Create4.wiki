@@ -1,10 +1,10 @@
 # Welcome to the Create4 wiki!
 
 ## Our Team
-* Madeline Lockyer
-* Anshuman Mander
-* Aiden Taylor
-* Finn Beardmore
+* Madeline Lockyer - 44800811
+* Anshuman Mander - 45123209
+* Aiden Taylor - 4434296
+* Finn Beardmore - 45893490
 
 <img src="https://github.com/AidenT98/Create4/blob/master/Images/newLogo.jpg" height="35%" width="35%">
 
