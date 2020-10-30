@@ -8,8 +8,8 @@ https://xd.adobe.com/view/94af9962-936a-42ac-6b3a-2458c36d45f9-e29e/?fullscreen
 ## Low Fidelity Prototype
 Building from our [[Research|Project Introduction]], [[Initial Investigations|Project Introduction]] and subsequent [[Vision of Solution|Vision of Solution]] we started building a low fidelity prototype to gather [[User Testing|User Testing]] from potential users. 
 
-[<img src="https://github.com/AidenT98/Create4/blob/master/Images/Play%20button.jpg" height="20%" width="20%">](https://www.youtube.com/watch?v=4QcgCY_wzUg) Video 1
-[<img src="https://github.com/AidenT98/Create4/blob/master/Images/Play%20button.jpg" height="20%" width="20%">](https://www.youtube.com/watch?v=bIxf27jt4AM) Video 2
+[<img src="https://github.com/AidenT98/Create4/blob/master/Images/Play%20button.jpg" height="20%" width="20%">](https://www.youtube.com/watch?v=4QcgCY_wzUg) Video #1
+[<img src="https://github.com/AidenT98/Create4/blob/master/Images/Play%20button.jpg" height="20%" width="20%">](https://www.youtube.com/watch?v=bIxf27jt4AM) Video #2
 
 
 <img src="https://github.com/AidenT98/Create4/blob/master/Images/LowFidelityImage1.png" height="40%" width="40%">
@@ -23,16 +23,19 @@ Following our user testing (see [[User Testing|User Testing]]) & stand ups (see 
 
 [<img src="https://github.com/AidenT98/Create4/blob/master/Images/Play%20button.jpg" height="20%" width="20%">](https://www.youtube.com/watch?v=TEg26e7w2ng) 
 
-
+<img src="https://github.com/AidenT98/Create4/blob/master/Images/Ideas%20of%20what%20a%20Low-Fidelity%20Solution%20could%20look%20like.png" height="50%" width="50%">
 
 
 ## High Fidelity Prototype
 We started to expand out the features of our prototype by transitioning to the HTML stack, implementing features such as the photo tool which aims to enable users to attach images to notes. We also gathered from our user testing & feedback that data insights would be beneficial to the families so we implemented 'qlik' which visualizes data in a simple clean interface which is accessible from the application.
 
-[![Check out the Video Here!](https://github.com/AidenT98/Create4/blob/master/Images/PrototypeScreenShot.png)](https://www.youtube.com/watch?v=di2zAiZc-fg&feature=youtu.be)
-https://www.youtube.com/watch?v=di2zAiZc-fg&feature=youtu.be
+[<img src="https://github.com/AidenT98/Create4/blob/master/Images/Play%20button.jpg" height="20%" width="20%">](https://www.youtube.com/watch?v=di2zAiZc-fg&feature=youtu.be) 
+
+<img src="https://github.com/AidenT98/Create4/blob/master/Images/PrototypeScreenShot.png" height="50%" width="50%">
 
 ## Additional Research Guiding Prototype
+**The following is some extra research we conducted specific to our prototype iteration:**
+
 Clickable wireframes, following the https://www.usability.gov/how-to-and-tools/methods/wireframing.html guidelines for wireframing and low fidelity prototyping
 
 Post Walkthrough and Interview Evaluations Questionnaire for elderly residents: 
