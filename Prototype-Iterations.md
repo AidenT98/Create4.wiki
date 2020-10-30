@@ -6,7 +6,7 @@ We started with some rough wireframes before creating an adobe Xd prototype whic
 https://xd.adobe.com/view/94af9962-936a-42ac-6b3a-2458c36d45f9-e29e/?fullscreen
 
 ## Low Fidelity Prototype
-Building from our [[Research|Project Introduction]], [[Initial Investigations|Project Introduction]] and subsequent [[Vision of Solution|Vision of Solution]] we started building a low fidelity prototype to gather [[User Testing|User Testing]] from potential users. 
+Building from our [[Research|Project Introduction]], [[Initial Investigations|Project Introduction]] and subsequent [[Vision of Solution|Vision of Solution]] we started building a low fidelity prototype to gather [[User Testing|User Testing]] from potential users. See the following video walk-throughs of the low fidelity prototype here:
 
 [<img src="https://github.com/AidenT98/Create4/blob/master/Images/Play%20button.jpg" height="20%" width="20%">](https://www.youtube.com/watch?v=4QcgCY_wzUg) Video #1
 [<img src="https://github.com/AidenT98/Create4/blob/master/Images/Play%20button.jpg" height="20%" width="20%">](https://www.youtube.com/watch?v=bIxf27jt4AM) Video #2
@@ -19,7 +19,8 @@ Building from our [[Research|Project Introduction]], [[Initial Investigations|Pr
 <img src="https://github.com/AidenT98/Create4/blob/master/Images/LowFidelityImage3.png" height="50%" width="50%">
 
 ## Medium Fidelity Prototype
-Following our user testing (see [[User Testing|User Testing]]) & stand ups (see [[Stand ups|Stand ups]]) relevant iterations to the prototype were made as our understanding of how the users are crossing the gulfs of execution and evaluation developed and we gained meaningful insights.
+Following our user testing (see [[User Testing|User Testing]]) & stand ups (see [[Stand ups|Stand ups]]) relevant iterations to the prototype were made as our understanding of how the users are crossing the gulfs of execution and evaluation developed and we gained meaningful insights. See the following video walk-through of the medium fidelity prototype here:
+
 
 [<img src="https://github.com/AidenT98/Create4/blob/master/Images/Play%20button.jpg" height="20%" width="20%">](https://www.youtube.com/watch?v=TEg26e7w2ng) 
 
@@ -27,7 +28,7 @@ Following our user testing (see [[User Testing|User Testing]]) & stand ups (see 
 
 
 ## High Fidelity Prototype
-We started to expand out the features of our prototype by transitioning to the HTML stack, implementing features such as the photo tool which aims to enable users to attach images to notes. We also gathered from our user testing & feedback that data insights would be beneficial to the families so we implemented 'qlik' which visualizes data in a simple clean interface which is accessible from the application.
+We started to expand out the features of our prototype by transitioning to the HTML stack, implementing features such as the photo tool which aims to enable users to attach images to notes. We also gathered from our user testing & feedback that data insights would be beneficial to the families so we implemented 'qlik' which visualizes data in a simple clean interface which is accessible from the application. See the following video walk-through of the high fidelity prototype here:
 
 [<img src="https://github.com/AidenT98/Create4/blob/master/Images/Play%20button.jpg" height="20%" width="20%">](https://www.youtube.com/watch?v=di2zAiZc-fg&feature=youtu.be) 
 
